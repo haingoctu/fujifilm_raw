@@ -8,7 +8,8 @@ import (
 	"path/filepath" // Added for cross-platform path joining
 	"strings"
 	"time"
-	// Using laurent22/go-trash for recycle bin functionality
+
+	trash "github.com/hymkor/trash-go"
 )
 
 func main() {
@@ -302,7 +303,7 @@ func deleteRAWIfJPGDoesntExist(dir string, performDeletion bool) {
 	// Now, handle the final disposition of the staging folder based on performDeletion
 	if performDeletion {
 		fmt.Printf("The --delete flag was provided. Sending the staging directory '%s' to the system recycle bin...\n", newFolderPath)
-		err := gotrash.Trash(newFolderPath) // Using gotrash.Trash for recycle bin functionality
+		err := trash.Throw(newFolderPath)
 		if err != nil {
 			fmt.Printf("Error sending directory %s to recycle bin: %v\n", newFolderPath, err)
 			fmt.Println("The directory and its contents remain at the specified path. Please delete manually if desired.")
