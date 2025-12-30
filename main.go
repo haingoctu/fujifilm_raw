@@ -8,8 +8,7 @@ import (
 	"path/filepath" // Added for cross-platform path joining
 	"strings"
 	"time"
-
-	"github.com/skratchdot/open-golang/open" // Added for recycle bin functionality
+	// Using laurent22/go-trash for recycle bin functionality
 )
 
 func main() {
@@ -303,7 +302,7 @@ func deleteRAWIfJPGDoesntExist(dir string, performDeletion bool) {
 	// Now, handle the final disposition of the staging folder based on performDeletion
 	if performDeletion {
 		fmt.Printf("The --delete flag was provided. Sending the staging directory '%s' to the system recycle bin...\n", newFolderPath)
-		err := open.Trash(newFolderPath)
+		err := gotrash.Trash(newFolderPath) // Using gotrash.Trash for recycle bin functionality
 		if err != nil {
 			fmt.Printf("Error sending directory %s to recycle bin: %v\n", newFolderPath, err)
 			fmt.Println("The directory and its contents remain at the specified path. Please delete manually if desired.")

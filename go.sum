@@ -1,2 +1,4 @@
+github.com/laurent22/go-trash v0.0.0-20250304161307-725f51160fe4 h1:XR079ZrYxC1+JGkfHe5zgbsKvCFynwcvrO7CrdgtnSE=
+github.com/laurent22/go-trash v0.0.0-20250304161307-725f51160fe4/go.mod h1:eXLX8oRhB8MuD8er7n4QQYCultp7I+dI3rZVnNAFpnk=
 github.com/skratchdot/open-golang v0.0.0-20200116055534-eef842397966 h1:JIAuq3EEf9cgbU6AtGPK4CTG3Zf6CKMNqf0MHTggAUA=
 github.com/skratchdot/open-golang v0.0.0-20200116055534-eef842397966/go.mod h1:sUM3LWHvSMaG192sy56D9F7CNvL7jUJVXoqM1QKLnog=
